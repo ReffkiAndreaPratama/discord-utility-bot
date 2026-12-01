@@ -9,7 +9,7 @@ export const config = {
   ownerId: process.env.OWNER_ID ?? '929300913137549363',
   prefix: process.env.PREFIX ?? '?',
   embedColor: 0x5865f2 as const,
-  dataDir: path.join(__dirname, '..', '..', 'data'),
+  dataDir: process.env.DATA_DIR ?? path.join(__dirname, '..', '..', 'data'),
 };
 
 if (!config.token) {
